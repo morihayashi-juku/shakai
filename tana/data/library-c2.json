@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中2）：中2のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c2_ から始める。",
- "updated": "2026-11-17",
+ "updated": "2026-12-04",
  "items": [
   {
    "file": "c2_hw01_tairiku.pdf",
@@ -318,91 +318,91 @@
    "ans": true
   },
   {
-   "file": "c2_hw22_kanto.pdf",
-   "step": "c2-nihon-chiiki-e",
-   "title": "No.22 関東地方",
+   "file": "c2_hw22_sanmyaku.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.22 世界の主な山脈と造山帯",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw22_kanto_ans.pdf",
-   "step": "c2-nihon-chiiki-e",
-   "title": "No.22 関東地方 こたえ",
-   "pages": 2,
-   "note": "同じ形に赤で答え",
-   "ans": true
-  },
-  {
-   "file": "c2_hw23_tohoku_hokkaido.pdf",
-   "step": "c2-nihon-chiiki-e",
-   "title": "No.23 東北地方・北海道地方",
-   "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
-  },
-  {
-   "file": "c2_hw23_tohoku_hokkaido_ans.pdf",
-   "step": "c2-nihon-chiiki-e",
-   "title": "No.23 東北地方・北海道地方 こたえ",
+   "file": "c2_hw22_sanmyaku_ans.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.22 世界の主な山脈と造山帯 こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw24_rekishi_kodai1.pdf",
-   "step": "c2-rekishi-kodai",
-   "title": "No.24 歴史① 文明のおこり〜古墳時代",
+   "file": "c2_hw23_sekai_kikou.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.23 世界の各地域の気候",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw24_rekishi_kodai1_ans.pdf",
-   "step": "c2-rekishi-kodai",
-   "title": "No.24 歴史① 文明のおこり〜古墳時代 こたえ",
-   "pages": 2,
-   "note": "同じ形に赤で答え",
-   "ans": true
-  },
-  {
-   "file": "c2_hw25_rekishi_kodai2.pdf",
-   "step": "c2-rekishi-kodai",
-   "title": "No.25 歴史② 飛鳥・奈良・平安時代",
-   "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
-  },
-  {
-   "file": "c2_hw25_rekishi_kodai2_ans.pdf",
-   "step": "c2-rekishi-kodai",
-   "title": "No.25 歴史② 飛鳥・奈良・平安時代 こたえ",
+   "file": "c2_hw23_sekai_kikou_ans.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.23 世界の各地域の気候 こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw26_rekishi_kamakura.pdf",
-   "step": "c2-rekishi-chusei",
-   "title": "No.26 歴史③ 鎌倉時代",
+   "file": "c2_hw24_africa_keizai.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.24 アフリカ州の経済（資料の読み取り）",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw26_rekishi_kamakura_ans.pdf",
-   "step": "c2-rekishi-chusei",
-   "title": "No.26 歴史③ 鎌倉時代 こたえ",
+   "file": "c2_hw24_africa_keizai_ans.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.24 アフリカ州の経済（資料の読み取り） こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw27_rekishi_muromachi.pdf",
-   "step": "c2-rekishi-chusei",
-   "title": "No.27 歴史④ 南北朝・室町時代",
+   "file": "c2_hw25_energy.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.25 日本と世界のエネルギー（資料の読み取り）",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw27_rekishi_muromachi_ans.pdf",
-   "step": "c2-rekishi-chusei",
-   "title": "No.27 歴史④ 南北朝・室町時代 こたえ",
+   "file": "c2_hw25_energy_ans.pdf",
+   "step": "c2-jitsu-chiri",
+   "title": "No.25 日本と世界のエネルギー（資料の読み取り） こたえ",
+   "pages": 2,
+   "note": "同じ形に赤で答え",
+   "ans": true
+  },
+  {
+   "file": "c2_hw26_kyushu_shizen.pdf",
+   "step": "c2-jitsu-chiiki",
+   "title": "No.26 九州地方の自然",
+   "pages": 2,
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
+  },
+  {
+   "file": "c2_hw26_kyushu_shizen_ans.pdf",
+   "step": "c2-jitsu-chiiki",
+   "title": "No.26 九州地方の自然 こたえ",
+   "pages": 2,
+   "note": "同じ形に赤で答え",
+   "ans": true
+  },
+  {
+   "file": "c2_hw27_chushi_kougyou.pdf",
+   "step": "c2-jitsu-chiiki",
+   "title": "No.27 中国・四国地方の工業（資料の読み取り）",
+   "pages": 2,
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
+  },
+  {
+   "file": "c2_hw27_chushi_kougyou_ans.pdf",
+   "step": "c2-jitsu-chiiki",
+   "title": "No.27 中国・四国地方の工業（資料の読み取り） こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
@@ -423,91 +423,91 @@
    "ans": true
   },
   {
-   "file": "c2_hw29_rekishi_sengoku.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.29 歴史⑤ ヨーロッパ人の来航と全国統一",
+   "file": "c2_hw29_seiji1.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.29 各時代の政治① 縄文時代〜平安時代",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw29_rekishi_sengoku_ans.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.29 歴史⑤ ヨーロッパ人の来航と全国統一 こたえ",
-   "pages": 2,
-   "note": "同じ形に赤で答え",
-   "ans": true
-  },
-  {
-   "file": "c2_hw30_rekishi_edo1.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.30 歴史⑥ 江戸幕府の成立と鎖国",
-   "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
-  },
-  {
-   "file": "c2_hw30_rekishi_edo1_ans.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.30 歴史⑥ 江戸幕府の成立と鎖国 こたえ",
+   "file": "c2_hw29_seiji1_ans.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.29 各時代の政治① 縄文時代〜平安時代 こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw31_rekishi_edo2.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.31 歴史⑦ 江戸時代の産業・改革・文化",
+   "file": "c2_hw30_seiji2.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.30 各時代の政治② 鎌倉時代〜江戸時代",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw31_rekishi_edo2_ans.pdf",
-   "step": "c2-rekishi-kinsei",
-   "title": "No.31 歴史⑦ 江戸時代の産業・改革・文化 こたえ",
-   "pages": 2,
-   "note": "同じ形に赤で答え",
-   "ans": true
-  },
-  {
-   "file": "c2_hw32_chiri_matome.pdf",
-   "step": "c2-matome-all",
-   "title": "No.32 地理のまとめ 世界と日本",
-   "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
-  },
-  {
-   "file": "c2_hw32_chiri_matome_ans.pdf",
-   "step": "c2-matome-all",
-   "title": "No.32 地理のまとめ 世界と日本 こたえ",
+   "file": "c2_hw30_seiji2_ans.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.30 各時代の政治② 鎌倉時代〜江戸時代 こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw33_rekishi_matome.pdf",
-   "step": "c2-matome-all",
-   "title": "No.33 歴史のまとめ 時代の流れと人物",
+   "file": "c2_hw31_bunka.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.31 各時代の文化 作品・芸能・建築物",
    "pages": 2,
-   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw33_rekishi_matome_ans.pdf",
-   "step": "c2-matome-all",
-   "title": "No.33 歴史のまとめ 時代の流れと人物 こたえ",
+   "file": "c2_hw31_bunka_ans.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.31 各時代の文化 作品・芸能・建築物 こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
   },
   {
-   "file": "c2_hw34_mini_test.pdf",
-   "step": "c2-matome-all",
-   "title": "No.34 全範囲ミニテスト",
+   "file": "c2_hw32_bukkyo.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.32 各時代の仏教",
    "pages": 2,
-   "note": "A4両面1枚。解説なしのミニテスト（15分）"
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
   },
   {
-   "file": "c2_hw34_mini_test_ans.pdf",
-   "step": "c2-matome-all",
-   "title": "No.34 全範囲ミニテスト こたえ",
+   "file": "c2_hw32_bukkyo_ans.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.32 各時代の仏教 こたえ",
+   "pages": 2,
+   "note": "同じ形に赤で答え",
+   "ans": true
+  },
+  {
+   "file": "c2_hw33_edo_jinbutsu.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.33 江戸時代の主な人物の政策",
+   "pages": 2,
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
+  },
+  {
+   "file": "c2_hw33_edo_jinbutsu_ans.pdf",
+   "step": "c2-jitsu-rekishi",
+   "title": "No.33 江戸時代の主な人物の政策 こたえ",
+   "pages": 2,
+   "note": "同じ形に赤で答え",
+   "ans": true
+  },
+  {
+   "file": "c2_hw34_edo_sangyou.pdf",
+   "step": "c2-jitsu-sangyou",
+   "title": "No.34 江戸時代の産業の発展（資料の読み取り）",
+   "pages": 2,
+   "note": "A4両面1枚。表も裏も前半＝解説・後半＝問題（実力テストの範囲）"
+  },
+  {
+   "file": "c2_hw34_edo_sangyou_ans.pdf",
+   "step": "c2-jitsu-sangyou",
+   "title": "No.34 江戸時代の産業の発展（資料の読み取り） こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true
@@ -515,14 +515,14 @@
   {
    "file": "c2_hw35_fukushu5.pdf",
    "step": "c2-fukushu-week",
-   "title": "No.35 復習5 No.29〜33のまとめ",
+   "title": "No.35 復習5 No.29〜34のまとめ",
    "pages": 2,
    "note": "A4両面1枚。解説なしの復習の日"
   },
   {
    "file": "c2_hw35_fukushu5_ans.pdf",
    "step": "c2-fukushu-week",
-   "title": "No.35 復習5 No.29〜33のまとめ こたえ",
+   "title": "No.35 復習5 No.29〜34のまとめ こたえ",
    "pages": 2,
    "note": "同じ形に赤で答え",
    "ans": true

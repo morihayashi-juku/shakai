@@ -79,29 +79,29 @@
     {
      "id": "c2-nihon-chiiki-w",
      "name": "日本の諸地域（九州〜中部）"
-    },
-    {
-     "id": "c2-nihon-chiiki-e",
-     "name": "日本の諸地域（関東〜北海道）"
     }
    ]
   },
   {
-   "id": "c2-rekishi",
-   "name": "歴史（近世まで）",
+   "id": "c2-jitsu",
+   "name": "実力テストの範囲（2年・1月）",
    "grade": "中2",
    "steps": [
     {
-     "id": "c2-rekishi-kodai",
-     "name": "古代まで（文明のおこり〜平安）"
+     "id": "c2-jitsu-chiri",
+     "name": "地理：山脈・世界の気候・アフリカの経済・エネルギー"
     },
     {
-     "id": "c2-rekishi-chusei",
-     "name": "中世（鎌倉〜室町）"
+     "id": "c2-jitsu-chiiki",
+     "name": "地歴融合：九州の自然・中国四国の工業"
     },
     {
-     "id": "c2-rekishi-kinsei",
-     "name": "近世（戦国〜江戸）"
+     "id": "c2-jitsu-rekishi",
+     "name": "歴史：各時代の政治・文化・仏教・江戸の人物"
+    },
+    {
+     "id": "c2-jitsu-sangyou",
+     "name": "地歴融合：江戸時代の産業（資料の読み取り）"
     }
    ]
   },
@@ -113,10 +113,6 @@
     {
      "id": "c2-fukushu-week",
      "name": "週の復習（要点なし）"
-    },
-    {
-     "id": "c2-matome-all",
-     "name": "地理と歴史のまとめ"
     }
    ]
   }

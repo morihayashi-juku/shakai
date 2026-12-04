@@ -206,3 +206,63 @@ def jisa_line(points, W=700, H=120, lo=-90, hi=180):
         s += f'<circle cx="{x(d)}" cy="60" r="6" fill="#d22"/><text x="{x(d)}" y="42" text-anchor="middle" font-size="14" font-weight="bold">{nm}</text>'
     s += f'<text x="{x(hi)}" y="105" text-anchor="end" font-size="11" fill="#555">15度ごとに目もり（15度で1時間の時差）→ 東ほど時刻が早い</text>'
     return s + "</svg>"
+
+
+PAL = ["#7fb2ea", "#f3a5a5", "#a8d8a0", "#f7d48a", "#c9b3e6", "#d9d9d9", "#9fd6d6"]
+
+
+def stack_bars(rows, cats, title="", note="", W=640, rowh=34):
+    """100％の帯グラフ。rows＝[(名前, [各分類の％...])]、cats＝分類名。資料の読み取り用。"""
+    L, R, T = 120, 20, 30 + (16 if title else 0)
+    H = T + rowh * len(rows) + 46 + (14 if note else 0)
+    pw = W - L - R
+    s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Noto Sans CJK JP">'
+    if title:
+        s += f'<text x="{W/2}" y="16" text-anchor="middle" font-size="15" font-weight="bold">{title}</text>'
+    for k, c in enumerate(cats):
+        x = L + k * (pw / len(cats))
+        s += f'<rect x="{x}" y="{T-24}" width="12" height="12" fill="{PAL[k]}"/><text x="{x+16}" y="{T-14}" font-size="11">{c}</text>'
+    for i, (nm, vals) in enumerate(rows):
+        y = T + i * rowh; x = L
+        s += f'<text x="{L-8}" y="{y+rowh/2+4}" text-anchor="end" font-size="13" font-weight="bold">{nm}</text>'
+        for k, v in enumerate(vals):
+            w = pw * v / 100
+            s += f'<rect x="{x}" y="{y+4}" width="{w}" height="{rowh-8}" fill="{PAL[k]}" stroke="#fff"/>'
+            if v >= 7:
+                s += f'<text x="{x+w/2}" y="{y+rowh/2+4}" text-anchor="middle" font-size="11">{v}</text>'
+            x += w
+    yb = T + rowh * len(rows)
+    for p in range(0, 101, 20):
+        xx = L + pw * p / 100
+        s += f'<line x1="{xx}" y1="{yb}" x2="{xx}" y2="{yb+4}" stroke="#333"/><text x="{xx}" y="{yb+16}" text-anchor="middle" font-size="10">{p}％</text>'
+    if note:
+        s += f'<text x="{W-R}" y="{H-6}" text-anchor="end" font-size="10" fill="#555">{note}</text>'
+    return s + "</svg>"
+
+
+def bar_graph(labels, vals, unit, title="", ymax=None, W=520, H=260, color="#7fb2ea", note=""):
+    """たての棒グラフ（数値つき）。"""
+    L, R, T, B = 50, 16, 30 if title else 14, 40 + (12 if note else 0)
+    pw, ph = W - L - R, H - T - B
+    ymax = ymax or max(vals) * 1.15
+    s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Noto Sans CJK JP">'
+    if title:
+        s += f'<text x="{W/2}" y="18" text-anchor="middle" font-size="15" font-weight="bold">{title}</text>'
+    step = 10 ** len(str(int(ymax))) / 10
+    while ymax / step > 6: step *= 2
+    v = 0
+    while v <= ymax:
+        y = T + ph * (1 - v / ymax)
+        s += f'<line x1="{L}" y1="{y}" x2="{L+pw}" y2="{y}" stroke="#ddd"/><text x="{L-4}" y="{y+4}" text-anchor="end" font-size="10">{int(v)}</text>'
+        v += step
+    s += f'<text x="{L-4}" y="{T-4}" text-anchor="end" font-size="10">{unit}</text>'
+    bw = pw / len(vals)
+    for i, (lb, val) in enumerate(zip(labels, vals)):
+        x = L + i * bw + bw * 0.2; y = T + ph * (1 - val / ymax)
+        s += f'<rect x="{x}" y="{y}" width="{bw*0.6}" height="{T+ph-y}" fill="{color}"/>'
+        s += f'<text x="{x+bw*0.3}" y="{y-4}" text-anchor="middle" font-size="12" font-weight="bold">{val}</text>'
+        s += f'<text x="{x+bw*0.3}" y="{T+ph+16}" text-anchor="middle" font-size="12">{lb}</text>'
+    s += f'<line x1="{L}" y1="{T+ph}" x2="{L+pw}" y2="{T+ph}" stroke="#333"/>'
+    if note:
+        s += f'<text x="{W-R}" y="{H-4}" text-anchor="end" font-size="10" fill="#555">{note}</text>'
+    return s + "</svg>"

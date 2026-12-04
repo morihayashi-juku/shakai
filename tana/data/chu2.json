@@ -1,6 +1,6 @@
 {
  "_memo": "中2の社会の宿題と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。groups に \"day\"（mon / thu）を書く。kind は hw（宿題）／teacher（こたえ・先生用）／lesson（授業）。items は library-c2.json の file 名。log は新しいものを上に。",
- "updated": "2026-11-19",
+ "updated": "2026-12-04",
  "name": "中2",
  "badge": "中2",
  "longName": "中2（木曜に1週間分を渡す）",
@@ -9,7 +9,7 @@
   "thu"
  ],
  "about": [
-  "冬休み明けの実力テストに向けた基本の復習を、毎日1枚の宿題で出す（11/19〜12/23の5週間・No.1〜35。範囲は地理全部＋歴史は近世まで）。",
+  "冬休み明けの実力テスト（2年・1月）に向けた復習を、毎日1枚の宿題で出す（11/19〜12/23の5週間・No.1〜35）。第4・5週（No.22〜35）は12/4に出た「学習のポイント」に合わせて作り直した。",
   "1枚＝A4両面。表も裏も「前半＝解説、後半＝問題」。各週の7枚目は解説なしの復習の日。",
   "毎週木曜に1週間分（7枚・木〜水）をまとめて渡し、次の木曜に回収して丸つけ（こたえは iPad で）。「今ここ」の週は日付で自動で切りかわる（金曜から次の週）。"
  ],
@@ -32,6 +32,10 @@
   "text": "5週分（No.1〜35）作成ずみ。今週の分が「今ここ」に出る"
  },
  "log": [
+  {
+   "date": "2026-12-04",
+   "text": "実力テストの範囲（学習のポイント）が出たので、まだ渡していない第4・5週（No.22〜35）を範囲に合わせて作り直した（山脈・世界の気候・アフリカの経済・エネルギー・九州の自然・中国四国の工業・各時代の政治・文化・仏教・江戸の人物・江戸の産業・資料の読み取り）。関東・東北・北海道などの範囲外は外した。"
+  },
   {
    "date": "2026-11-19",
    "text": "生徒が解けない問題があったので、全35枚を「解説だけで解ける」ように直した（地図・図のヒント＝名前と場所、語群【 】、足りない内容を解説に追加）。 裏の問題の答えが表にしかない所は、その文を裏の解説にも「表の解説から」として書いた（No.2の緯度・経度は表へ移した）。"
@@ -269,12 +273,11 @@
    "label": "④",
    "from": "2026-12-04",
    "steps": [
-    "c2-fukushu-week",
-    "c2-nihon-chiiki-e",
-    "c2-rekishi-kodai",
-    "c2-rekishi-chusei"
+    "c2-jitsu-chiri",
+    "c2-jitsu-chiiki",
+    "c2-fukushu-week"
    ],
-   "title": "第4週 12/10（木）〜12/16（水）　No.22〜28",
+   "title": "第4週 12/10（木）〜12/16（水）　No.22〜28（実力テストの範囲：地理・地歴融合）",
    "note": "12/10（木）に No.22〜28 をまとめて渡す（1日1枚）。同じ日に No.15〜21 を回収して丸つけ。",
    "groups": [
     {
@@ -283,22 +286,22 @@
      "day": "thu",
      "items": [
       {
-       "file": "c2_hw22_kanto.pdf"
+       "file": "c2_hw22_sanmyaku.pdf"
       },
       {
-       "file": "c2_hw23_tohoku_hokkaido.pdf"
+       "file": "c2_hw23_sekai_kikou.pdf"
       },
       {
-       "file": "c2_hw24_rekishi_kodai1.pdf"
+       "file": "c2_hw24_africa_keizai.pdf"
       },
       {
-       "file": "c2_hw25_rekishi_kodai2.pdf"
+       "file": "c2_hw25_energy.pdf"
       },
       {
-       "file": "c2_hw26_rekishi_kamakura.pdf"
+       "file": "c2_hw26_kyushu_shizen.pdf"
       },
       {
-       "file": "c2_hw27_rekishi_muromachi.pdf"
+       "file": "c2_hw27_chushi_kougyou.pdf"
       },
       {
        "file": "c2_hw28_fukushu4.pdf"
@@ -340,11 +343,11 @@
    "label": "⑤",
    "from": "2026-12-11",
    "steps": [
-    "c2-fukushu-week",
-    "c2-rekishi-kinsei",
-    "c2-matome-all"
+    "c2-jitsu-rekishi",
+    "c2-jitsu-sangyou",
+    "c2-fukushu-week"
    ],
-   "title": "第5週 12/17（木）〜12/23（水）　No.29〜35",
+   "title": "第5週 12/17（木）〜12/23（水）　No.29〜35（実力テストの範囲：歴史・地歴融合）",
    "note": "12/17（木）に No.29〜35 をまとめて渡す（1日1枚）。同じ日に No.22〜28 を回収して丸つけ。",
    "groups": [
     {
@@ -353,22 +356,22 @@
      "day": "thu",
      "items": [
       {
-       "file": "c2_hw29_rekishi_sengoku.pdf"
+       "file": "c2_hw29_seiji1.pdf"
       },
       {
-       "file": "c2_hw30_rekishi_edo1.pdf"
+       "file": "c2_hw30_seiji2.pdf"
       },
       {
-       "file": "c2_hw31_rekishi_edo2.pdf"
+       "file": "c2_hw31_bunka.pdf"
       },
       {
-       "file": "c2_hw32_chiri_matome.pdf"
+       "file": "c2_hw32_bukkyo.pdf"
       },
       {
-       "file": "c2_hw33_rekishi_matome.pdf"
+       "file": "c2_hw33_edo_jinbutsu.pdf"
       },
       {
-       "file": "c2_hw34_mini_test.pdf"
+       "file": "c2_hw34_edo_sangyou.pdf"
       },
       {
        "file": "c2_hw35_fukushu5.pdf"
@@ -381,22 +384,22 @@
      "day": "thu",
      "items": [
       {
-       "file": "c2_hw22_kanto_ans.pdf"
+       "file": "c2_hw22_sanmyaku_ans.pdf"
       },
       {
-       "file": "c2_hw23_tohoku_hokkaido_ans.pdf"
+       "file": "c2_hw23_sekai_kikou_ans.pdf"
       },
       {
-       "file": "c2_hw24_rekishi_kodai1_ans.pdf"
+       "file": "c2_hw24_africa_keizai_ans.pdf"
       },
       {
-       "file": "c2_hw25_rekishi_kodai2_ans.pdf"
+       "file": "c2_hw25_energy_ans.pdf"
       },
       {
-       "file": "c2_hw26_rekishi_kamakura_ans.pdf"
+       "file": "c2_hw26_kyushu_shizen_ans.pdf"
       },
       {
-       "file": "c2_hw27_rekishi_muromachi_ans.pdf"
+       "file": "c2_hw27_chushi_kougyou_ans.pdf"
       },
       {
        "file": "c2_hw28_fukushu4_ans.pdf"
@@ -410,7 +413,7 @@
    "label": "⑥",
    "from": "2026-12-18",
    "steps": [
-    "c2-matome-all",
+    "c2-jitsu-rekishi",
     "c2-fukushu-week"
    ],
    "title": "12/24（木）　第5週の回収・丸つけ",
@@ -422,22 +425,22 @@
      "day": "thu",
      "items": [
       {
-       "file": "c2_hw29_rekishi_sengoku_ans.pdf"
+       "file": "c2_hw29_seiji1_ans.pdf"
       },
       {
-       "file": "c2_hw30_rekishi_edo1_ans.pdf"
+       "file": "c2_hw30_seiji2_ans.pdf"
       },
       {
-       "file": "c2_hw31_rekishi_edo2_ans.pdf"
+       "file": "c2_hw31_bunka_ans.pdf"
       },
       {
-       "file": "c2_hw32_chiri_matome_ans.pdf"
+       "file": "c2_hw32_bukkyo_ans.pdf"
       },
       {
-       "file": "c2_hw33_rekishi_matome_ans.pdf"
+       "file": "c2_hw33_edo_jinbutsu_ans.pdf"
       },
       {
-       "file": "c2_hw34_mini_test_ans.pdf"
+       "file": "c2_hw34_edo_sangyou_ans.pdf"
       },
       {
        "file": "c2_hw35_fukushu5_ans.pdf"
